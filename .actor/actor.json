@@ -2,7 +2,12 @@
     "actorSpecification": 1,
     "name": "pexels-scraper",
     "title": "Pexels Video & Image Bulk Scraper",
-    "description": "Searches and extracts high-quality stock videos and images in bulk from Pexels using the official fast, reliable API.",
+    "description": "Extract HD/4K stock videos (.mp4) and high-resolution images in bulk from Pexels via official API. Ideal for AI video generators, Shorts/TikTok automation, and MCP workflows.",
     "version": "0.1",
-    "dockerfile": "./.actor/Dockerfile"
+    "dockerfile": "./Dockerfile",
+    "input": "./INPUT_SCHEMA.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "output": "./output_schema.json"
 }

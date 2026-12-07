@@ -8,6 +8,7 @@
             "type": "string",
             "description": "The search keyword (e.g., 'nature', 'technology', 'fitness').",
             "editor": "textfield",
+            "default": "waterfall",
             "prefill": "waterfall"
         },
         "mediaType": {
@@ -29,7 +30,7 @@
         "orientation": {
             "title": "Orientation (Optional)",
             "type": "string",
-            "description": "Filter media by kuvasuhde (e.g. Portrait for TikTok/Reels).",
+            "description": "Filter media by aspect ratio / orientation (e.g. Portrait for TikTok, Reels, and Shorts).",
             "enum": [
                 "any",
                 "landscape",

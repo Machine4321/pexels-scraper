@@ -1,0 +1,12 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Pexels Video & Image Bulk Scraper Output",
+    "properties": {
+        "mediaItems": {
+            "type": "string",
+            "title": "Extracted Pexels Videos & Images",
+            "description": "Dataset containing stock videos and high-resolution images from Pexels with direct MP4/image download URLs, previews, dimensions, and author metadata.",
+            "template": "{{storages.datasets.default.apiUrl}}/items"
+        }
+    }
+}

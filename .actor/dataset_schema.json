@@ -1,0 +1,38 @@
+{
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "overview": {
+            "title": "Extracted Media",
+            "transformation": {
+                "fields": [
+                    "type",
+                    "search_query",
+                    "download_url",
+                    "preview_url",
+                    "width",
+                    "height",
+                    "duration_seconds",
+                    "author_name",
+                    "alt_text",
+                    "url"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "type": { "label": "Media Type" },
+                    "search_query": { "label": "Query" },
+                    "download_url": { "label": "Direct Download URL" },
+                    "preview_url": { "label": "Preview Thumbnail" },
+                    "width": { "label": "Width (px)" },
+                    "height": { "label": "Height (px)" },
+                    "duration_seconds": { "label": "Duration (s)" },
+                    "author_name": { "label": "Creator" },
+                    "alt_text": { "label": "Description" },
+                    "url": { "label": "Pexels URL" }
+                }
+            }
+        }
+    }
+}

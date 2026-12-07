@@ -183,7 +183,7 @@ async def main() -> None:
     async with Actor:
         # Load Actor input configuration
         actor_input = await Actor.get_input() or {}
-        query = actor_input.get("query")
+        query = str(actor_input.get("query") or "waterfall").strip()
         media_type = actor_input.get("mediaType", "both")
         max_results = actor_input.get("maxResults", 50)
         api_key = actor_input.get("apiKey")
